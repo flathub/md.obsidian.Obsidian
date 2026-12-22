@@ -1,4 +1,4 @@
-# Generated with flatpak-pip-generator git-remote-codecommit --runtime org.freedesktop.Sdk//26.08 --checker-data --yaml
+# Generated with flatpak-pip-generator git-remote-codecommit --runtime org.freedesktop.Sdk//26.08 --yaml
 name: python3-git-remote-codecommit
 buildsystem: simple
 build-commands:
@@ -6,43 +6,20 @@ build-commands:
     --prefix=${FLATPAK_DEST} "git-remote-codecommit" --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/ee/de/c9df76a63d82203a335b2ab02e5a976758747c9a5960b096dbc00c22f8eb/botocore-1.44.2-py3-none-any.whl
-    sha256: f255849e8adc413812162e100cf53c4d096d07d9fd6f1773d90fa6034f7d8980
-    x-checker-data:
-      type: pypi
-      name: botocore
-      packagetype: bdist_wheel
+    url: https://files.pythonhosted.org/packages/b2/0f/368162ef0a7d09b22901f0b3b2a4038bbf3cc1db3080c5319915be72bf38/botocore-1.45.7-py3-none-any.whl
+    sha256: dd1e5b2b43fa5025d6e6ad326cec4abe18b5513e34716a41ae540597afaf6d75
   - type: file
-    url: https://files.pythonhosted.org/packages/6c/a0/feb4dfa42e8cb1a0bd91667233254e49696cf6618f51ad5629f6efd89dae/git-remote-codecommit-1.17.tar.gz
-    sha256: fd4a9ba3fbd88cd455a8e2087765e415da0beaae9932d4e84010069a536de24e
-    x-checker-data:
-      type: pypi
-      name: git-remote-codecommit
+    url: https://files.pythonhosted.org/packages/ea/58/71a6047949f07a75ea7e1d273ba1c126e03c69f17a910d837f9368bc8dce/git_remote_codecommit-1.18.tar.gz
+    sha256: a34b737b0bd4b52932fd12cc42b3dfed5a7e4d87b5bc24910b90bf6e0f42f580
   - type: file
     url: https://files.pythonhosted.org/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl
     sha256: a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64
-    x-checker-data:
-      type: pypi
-      name: jmespath
-      packagetype: bdist_wheel
   - type: file
-    url: https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl
-    sha256: a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427
-    x-checker-data:
-      type: pypi
-      name: python-dateutil
-      packagetype: bdist_wheel
+    url: https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl
+    sha256: a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c
   - type: file
-    url: https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl
-    sha256: 4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274
-    x-checker-data:
-      type: pypi
-      name: six
-      packagetype: bdist_wheel
+    url: https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl
+    sha256: 0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec
   - type: file
-    url: https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl
-    sha256: 0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
-    x-checker-data:
-      type: pypi
-      name: urllib3
-      packagetype: bdist_wheel
+    url: https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl
+    sha256: 12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435
