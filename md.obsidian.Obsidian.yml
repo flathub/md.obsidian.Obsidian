@@ -60,8 +60,8 @@ modules:
       - find . -type f -name perllocal.pod -delete
     sources:
       - type: archive
-        sha256: f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f
-        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz
+        sha256: e47d8a27b093a7f1c3bb7dd0b11af9a9f187b14b62349033f45e7e3c7ad15725
+        url: https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.98.0.tar.xz
         x-checker-data:
           type: html
           url: https://mirrors.edge.kernel.org/pub/software/scm/git/
@@ -133,8 +133,8 @@ modules:
       - install -Dm755 bin/gh ${FLATPAK_DEST}/bin/gh
     sources:
       - type: archive
-        sha256: 98cb101ad87dbbd3f6b2f2bfcbd43197ccd07643140121d8a9cfaa91eadbc24e
-        url: https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_linux_amd64.tar.gz
+        sha256: 09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
+        url: https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -143,8 +143,8 @@ modules:
             | .browser_download_url
           version-query: .tag_name | sub("^v"; "")
       - type: archive
-        sha256: cb34cefc6f4e77b90731374a2b737516bb8f3033c6ca46aa949e5344f68069e3
-        url: https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_linux_arm64.tar.gz
+        sha256: 46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02
+        url: https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz
         only-arches: [aarch64]
         x-checker-data:
           type: json
@@ -159,8 +159,8 @@ modules:
       - install -Dm755 bin/pandoc ${FLATPAK_DEST}/bin/pandoc
     sources:
       - type: archive
-        sha256: c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8
-        url: https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz
+        sha256: b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac
+        url: https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -169,8 +169,8 @@ modules:
             | .browser_download_url
           version-query: .tag_name
       - type: archive
-        sha256: c692f3d78a415741bbbac4cdbbbe26fa7edca1f43d2301b982fbf4009cc8cf7f
-        url: https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-arm64.tar.gz
+        sha256: 715e5137b7594c243c4f5462ebae6d62d9d3f5bfa826f4ae833ade5e40a07052
+        url: https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz
         only-arches: [aarch64]
         x-checker-data:
           type: json
@@ -184,8 +184,8 @@ modules:
       - install -Dm755 rg ${FLATPAK_DEST}/bin/rg
     sources:
       - type: archive
-        sha256: 33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
-        url: https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep-15.2.0-x86_64-unknown-linux-musl.tar.gz
+        sha256: 54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0
+        url: https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -194,8 +194,8 @@ modules:
             | .browser_download_url
           version-query: .tag_name
       - type: archive
-        sha256: a740b91c82eaf9914cfedd353572f2791cbe0162c84101ee0951058f4dcbc90d
-        url: https://github.com/BurntSushi/ripgrep/releases/download/15.2.0/ripgrep-15.2.0-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 0b0bddcfaf42be1f3c56bf929d70defd1a2d96f2577aecbd7029a3734ddb4740
+        url: https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-aarch64-unknown-linux-gnu.tar.gz
         only-arches: [aarch64]
         x-checker-data:
           type: json
@@ -214,8 +214,8 @@ modules:
       - cp -r * ${FLATPAK_DEST}
     sources:
       - type: archive
-        url: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian-1.15.1.tar.gz
-        sha256: 09074f0635ecf366307d808d0fec06c01a87a0bcc66da6d34126ceece0eb8519
+        url: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2.tar.gz
+        sha256: 22c9fb2747ce7c960e030087cc3d6fc2a1e4402a09fdb82ec131485a348527bd
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -225,8 +225,8 @@ modules:
           version-query: .tag_name | sub("^v"; "")
           is-main-source: true
       - type: archive
-        url: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian-1.15.1-arm64.tar.gz
-        sha256: acc219e57e2630c4936e7655126572b62167ea02c2e66f8c25c948ad072b4e70
+        url: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2-arm64.tar.gz
+        sha256: d70c630c179119f6f8916e6bdd3ea419cadf2d910fe1d4f0626be74d32bae0b8
         only-arches: [aarch64]
         x-checker-data:
           type: json
